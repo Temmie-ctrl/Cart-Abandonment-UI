@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexShop Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+  <body>
+    <div class="dashboard-container">
+      <div class="top-navbar">
+        <h1>NEXSHOP</h1>
+        <input class="search-box" type="text" placeholder="Search cart items..."/>
+
+        <div class="top-right">
+          <a href="#">Orders</a>
+          <a href="#">Messages</a>
+          <a href="#">Help</a>
+          <div class="top-profile">
+            <img src="images/user-circle-Stroke-Standard.png" alt="Profile" />
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN SECTION (LEFT PANEL + DASHBOARD) -->
+      <div class="main-section">
+
+        <div class="left-panel">
+          <a class="active-leftpanel" href="#" class="active">Dashboard</a>
+          <a href="#">Overview</a>
+          <a href="#">Customers</a>
+          <a href="#">Reports</a>
+          <a href="#">Settings</a>
+        </div>
+
+        <!-- MAIN DASHBOARD -->
+        <div class="main-dashboard">
+          <!-- CART SECTION -->
+          <div class="cart-section">
+            <h2>Abandoned Carts</h2>
+
+            <!-- Customer 1 -->
+            <div class="cart-item">
+              <div class="item-details-container">
+                <img src="images/—Pngtree—sports shoes_15910407.png" alt="image by pngtree.com" />
+                <div class="item-details">
+                  <h3>Jane Smith</h3>
+                  <p class="email">jane.smith@example.com</p>
+                  <div class="item-details-icons">
+                    <div class="products">
+                      <img src="images/package-01-Stroke-Sharp.png" alt="">
+                      <p>Shadowtech Eclipse Sneakers, Socks</p>
+                    </div>
+                    <div class="price">
+                      <img src="images/money-01-Stroke-Standard.png" alt="">
+                      <p>£120.53</p>
+                    </div>
+                    <div class="time">
+                      <img src="images/time-04-Stroke-Standard.png" alt="">
+                      <p>4h 23m</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="btn in-stock">In Stock</button>
+              </div>
+              <div class="action-area">
+                <button class="btn reminder">Send Reminder</button>
+              </div>
+            </div>
+
+            <!-- Customer 2 -->
+            <div class="cart-item">
+              <div class="item-details-container">
+                <img src="images/—Pngtree—thick winter jacket with a_20078895.png" alt="Neonoir Vanguard Boots" />
+                <div class="item-details">
+                  <h3>Tom Brown</h3>
+                  <p class="email">tom.brown@example.com</p>
+                  <div class="item-details-icons">
+                    <div class="products">
+                      <img src="images/package-01-Stroke-Sharp.png" alt="">
+                      <p>Shadowtech Eclipse Sneakers, Socks</p>
+                    </div>
+                    <div class="price">
+                      <img src="images/money-01-Stroke-Standard.png" alt="">
+                      <p>£120.53</p>
+                    </div>
+                    <div class="time">
+                      <img src="images/time-04-Stroke-Standard.png" alt="">
+                      <p>4h 23m</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="btn out-of-stock">Out of Stock</button>
+              </div>
+              <div class="action-area">
+                <button class="btn reminder">Send Reminder</button>
+              </div>
+            </div>
+
+            <!-- Customer 3 -->
+            <div class="cart-item">
+              <div class="item-details-container">
+                <img src="images/—Pngtree—thick winter jacket with a_20078895.png" alt="Neonoir Vanguard Boots" />
+                <div class="item-details">
+                  <h3>Aisha Khan</h3>
+                  <p class="email">aisha.khan@example.com</p>
+                  <div class="item-details-icons">
+                    <div class="products">
+                      <img src="images/package-01-Stroke-Sharp.png" alt="">
+                      <p>Cybergoth Stealth Kicks, Gloves</p>
+                    </div>
+                    <div class="price">
+                      <img src="images/money-01-Stroke-Standard.png" alt="">
+                      <p>£154.32</p>
+                    </div>
+                    <div class="time">
+                      <img src="images/time-04-Stroke-Standard.png" alt="">
+                      <p>30 min</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="btn purchased">Purchased</button>
+              </div>
+            </div>
+
+            <!-- Customer 4 -->
+            <div class="cart-item">
+              <div class="item-details-container">
+                <img src="images/—Pngtree—sports shoes_15910407.png" alt="image by pngtree.com" />
+                <div class="item-details">
+                  <h3>Emily Davis</h3>
+                  <p class="email">emily.davis@example.com</p>
+                  <div class="item-details-icons">
+                    <div class="products">
+                      <img src="images/package-01-Stroke-Sharp.png" alt="">
+                      <p>Aurora Winter Jacket, Beanie</p>
+                    </div>
+                    <div class="price">
+                      <img src="images/money-01-Stroke-Standard.png" alt="">
+                      <p>£189.99</p>
+                    </div>
+                    <div class="time">
+                      <img src="images/time-04-Stroke-Standard.png" alt="">
+                      <p>2d 3h</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="btn in-stock">In Stock</button>
+              </div>
+              <div class="action-area">
+                <button class="btn reminder">Send Reminder</button>
+              </div>
+            </div>
+
+            <!-- Customer 5 -->
+            <div class="cart-item">
+              <div class="item-details-container">
+                <img src="images/—Pngtree—thick winter jacket with a_20078895.png" alt="Neonoir Vanguard Boots" />
+                <div class="item-details">
+                  <h3>Daniel Green</h3>
+                  <p class="email">daniel.green@example.com</p>
+                  <div class="item-details-icons">
+                    <div class="products">
+                      <img src="images/package-01-Stroke-Sharp.png" alt="">
+                      <p>Echo Smartwatch, Charger Cable</p>
+                    </div>
+                    <div class="price">
+                      <img src="images/money-01-Stroke-Standard.png" alt="">
+                      <p>£259.75</p>
+                    </div>
+                    <div class="time">
+                      <img src="images/time-04-Stroke-Standard.png" alt="">
+                      <p>3h 45m</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="btn out-of-stock">Out of Stock</button>
+              </div>
+              <div class="action-area">
+                <button class="btn reminder">Send Reminder</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUMMARY -->
+          <div class="summary">
+            <h3>Summary</h3>
+            <div class="summary-item">
+              <p>Total Abandoned Carts</p>
+              <p>40</p>
+            </div>
+            <div class="summary-item">
+              <p>Reminders Sent</p>
+              <p>22</p>
+            </div>
+            <div class="summary-item">
+              <p>Recovered Carts</p>
+              <p>11</p>
+            </div>
+            <div class="summary-item total">
+              <p>Recovery Rate</p>
+              <p>27.5%</p>
+            </div>
+
+            <!-- ✅ PIE CHART INSERTED HERE -->
+            <div class="summary-chart">
+              <div class="pie-chart">
+                <div class="center-label">
+                  <p>27.5%</p>
+                  <span>Recovery</span>
+                </div>
+              </div>
+              <div class="chart-legend">
+                <div><span class="legend-box recovered"></span> Recovered</div>
+                <div><span class="legend-box pending"></span> Pending</div>
+                <div><span class="legend-box abandoned"></span> Abandoned</div>
+              </div>
+            </div>
+            <!-- ✅ END PIE CHART -->
+
+            <button class="btn export">Export Report</button>
+            <button class="btn download">Download Report</button>
+            <button class="btn share">Share report</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        © 2025 NexShop Analytics
+      </footer>
+    </div>
+  </body>
+</html>
